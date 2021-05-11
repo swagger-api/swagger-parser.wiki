@@ -1,1 +1,1 @@
-Welcome to the swagger-parser wiki !!
+Welcome to the swagger-parser wiki!!
